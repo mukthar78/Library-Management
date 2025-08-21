@@ -1,0 +1,11 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+  margin: 20px;
+}
+h1 { color: #333; }
+form input, form button {
+  margin: 5px;
+  padding: 8px;
+}
+ul { background: #fff; padding: 10px; border-radius: 5px; }

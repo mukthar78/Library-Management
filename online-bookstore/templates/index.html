@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Online Bookstore</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <h1>Online Bookstore</h1>
+  <form method="POST" action="/add">
+    <input type="text" name="title" placeholder="Book Title" required>
+    <input type="text" name="author" placeholder="Author" required>
+    <input type="number" step="0.01" name="price" placeholder="Price" required>
+    <button type="submit">Add Book</button>
+  </form>
+  <h2>Books Available</h2>
+  <ul>
+    {% for b in books %}
+      <li>{{ b[1] }} by {{ b[2] }} - ${{ b[3] }}</li>
+    {% endfor %}
+  </ul>
+</body>
+</html>
